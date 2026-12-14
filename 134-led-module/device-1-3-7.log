@@ -3,12 +3,12 @@
 устройство: 2e8a:000a
 серийный номер: 5303284719396B9C
 порт: COM3
-начало: 2026-12-14T18:43:08
+начало: 2026-12-14T18:49:14
    0.000 --> i
-   0.015 <-- dbg main:79 got i
-   0.015 <-- project: 134-led-module
-   0.015 <-- repo: https://github.com/Antongry/es-student
-   0.015 <-- board: pico
-   0.015 <-- serial: 5303284719396B9C
-   0.015 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   0.016 <-- dbg main:79 got i
+   0.016 <-- project: 134-led-module
+   0.016 <-- repo: https://github.com/Antongry/es-student
+   0.016 <-- board: pico
+   0.016 <-- serial: 5303284719396B9C
+   0.016 <-- chip: manufacturer 0x927, part 0x0002, revision 2
 итог: принято строк 6
